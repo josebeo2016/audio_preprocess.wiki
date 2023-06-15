@@ -17,5 +17,6 @@ class Object():
 ```
 ## Before commit:
 * Write unit test: the test will be conducted automatically by github action with `pytest tests` command. Run the test locally before committing. Test data should be commit also and stored at `tests/data/`
+* Add your required packages into `requirements.txt` and commit it with you
 * Declare your Object in __init__.py
 
